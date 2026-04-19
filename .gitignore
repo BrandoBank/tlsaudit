@@ -1,0 +1,14 @@
+# Compiled binary
+tlsaudit
+tlsaudit.exe
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+
+# Test artifacts
+*.json
+hosts.txt
